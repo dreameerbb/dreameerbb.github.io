@@ -11,7 +11,7 @@ e:"$Sreact.suspense"
 10:I[4431,[],""]
 :HL["/_next/static/css/05eaf7c0f0bf9f6a.css","style"]
 :HL["/_next/static/css/951d6efd515554f7.css","style"]
-0:{"P":null,"b":"0dd504af5359a34f337761cecae548f0793b72fb31448eea2d9555e4155d2818","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/05eaf7c0f0bf9f6a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/951d6efd515554f7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap main","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"empty","children":"This page is unavailable or has moved."}],["$","$L5",null,{"href":"/","children":"Back to home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+0:{"P":null,"b":"076c537ae997b39edbd90ad64ef303bc7c9448303e343ad52f7249dd92c152fc","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/05eaf7c0f0bf9f6a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/951d6efd515554f7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap main","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"empty","children":"This page is unavailable or has moved."}],["$","$L5",null,{"href":"/","children":"Back to home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[190,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"EditableSidebar"]
 12:I[190,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"EditableText"]
 13:I[5444,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"ResearchBackground"]
@@ -252,49 +252,113 @@ e:"$Sreact.suspense"
  
 
  
-17:T1f65, 
-
-내가 지식을 습득할 때, 문제를 해결할 때, 다른 사람들과 협업할 때에 가장 필요한 능력이 뭘까?
-
-열심히 배우려는 의지? 꾸준한 끈기와 나에 대한 믿음? 새로운 관점이나 트렌드에 defensive하지 않게 받아들이는 수용적 태도?
+17:T45c8,AI의 발전으로 개인이 혼자서는 이뤄낼 수 없었던 일을 이전보다 훨씬 쉽게 해낼 수 있게 되었다. 그렇다면 이런 시대에 나는 무엇으로 스스로의 경쟁력을 입증할 수 있을까?
 
  
 
-전부 중요하지만, 요즘은 메타에 집중하고 있다.
+이 질문에 답하기 전에, 경쟁력이 어디에서 비롯되는지를 생각해 보았다. 나는 두 가지 조건이 필요하다고 본다. 사람이나 사회에 유의미한 기여를 할 수 있어야 하고, 그 기여를 다른 누군가가 쉽게 대신할 수 없어야 한다.
 
-메타 인지, 메타 데이터, 메타적인 능력... 전부 많이 들어본 단어지만 메타가 정확히 무엇인지는 잘 알지 못했다.
+둘 중 하나라도 빠지면 경쟁력이라고 부르기 어렵다. 아무리 유용한 능력이라도 누구나 갖고 있다면 경쟁력이 되지 못하고, 아무리 희소한 능력이라도 쓸모가 없다면 수요가 있을 리 만무하다.
+
+ 
+
+ 
+
+### AI의 보급
+
+AI는 평균을 끌어올릴 뿐만 아니라, 하한을 높게 설정한다.
+
+경험이 적은 사람도 AI와 함께라면 숙련자에 가까운 퍼포먼스를 낼 수 있게 되었다. 하지만 모두가 같은 혜택을 누리는 만큼 스스로를 과대평가하기 쉬워졌고, 평균보다 월등히 앞서기는 오히려 어려워졌다고 생각한다.
+
+상담원 약 5천 명을 대상으로 한 연구에서, AI를 도입한 뒤 생산성은 평균 14% 올랐다. 여기서 초급 상담원의 생산성은 34% 올랐지만, 숙련된 상담원에게는 변화가 미미했다 [1]. 전문직 종사자들의 글쓰기 실험에서도 ChatGPT를 쓴 쪽은 작업 시간이 40% 줄고 결과물의 품질이 올랐으며, 참가자 사이의 실력 차이는 줄어들었다 [2].
+
+두 결과가 공통으로 의미하는 것은, AI가 평균적인 작업의 퀄리티를 올리고, 그 혜택은 뒤처져 있던 쪽에 크게 작용한다는 것이다.
+
+ 
+
+노동 시장에서도 비슷한 현상이 관찰된다. 미국의 급여 데이터를 분석한 연구에 따르면, AI에 많이 노출된 직종에서 사회 초년생의 고용이 상대적으로 줄어들고 있다. 이 감소는 교육이나 문서로 배울 수 있는 지식에 크게 의존하는 일에 집중되었고, 실전에서 몸으로 익히는 지식에 의존하는 일에서는 오히려 숙련자의 고용이 늘었다 [3].
+
+즉, '평균만큼 해낸다'는 것의 가치는 점점 떨어지고, 그 기준 또한 점점 높아지고 있다.
+
+ 
+
+이는 시험 점수, 자격증, 학위 같은 자격에도 같은 영향을 끼친다. 지금까지 자격이 증명해 온 것은 두 가지였다. 이 사람이 지식을 갖고 있다는 것, 그리고 무언가를 성실하게 해낸 믿을 만한 사람이라는 것이다. AI는 지식을 압도적으로 빠르게 보편화시킨 존재이다. 그러나 반대로, 누구나 그럴듯한 결과물을 만들 수 있는 시대에 신뢰는 오히려 더 중요해질 것이다. 다만 자격만으로 차별점을 갖기는 점점 어려워진다.
+
+ 
+
+ 
+
+그렇다고 AI가 모든 일을 전부 잘하는 것은 아니다. 컨설턴트 758명을 대상으로 한 실험에서, AI가 잘하는 과제에서는 AI를 쓴 사람들이 더 빨리, 더 좋은 결과를 냈다. 하지만 AI의 능력 밖에 있는 과제에서는 AI를 쓴 사람들이 오히려 틀린 답을 더 많이 냈다 [4].
+
+게다가 사람들은 AI가 자신을 돕고 있는지조차 정확히 알지 못한다. 숙련된 오픈소스 개발자들을 대상으로 한 실험에서, AI와 함께 한 작업은 실제로 19% 더 오래 걸렸다. 하지만 정작 개발자들은 AI 덕분에 작업 속도가 빨라졌다고 믿었다 [5].
+
+ 
+
+내 경험도 이와 유사한 부분이 있다. AI에게 일을 맡길 때, 내가 정하지 않은 디테일은 AI가 어림짐작으로 결정한다. 요청이 두루뭉술할수록 AI 스스로의 추측으로 채워지는 부분이 늘어나고, 결과물은 내가 원한 것에서 점점 멀어지게 된다.
+
+더 큰 문제는, 내가 고민했어야 할 빈 부분까지 AI가 대신 채워 준다는 것이다. 깊이 생각하지 않아도 일이 알아서 굴러가기 때문에, 스스로의 사고의 깊이는 얕은 곳에 머물게 된다.
+
+ 
+
+그래서 내가 길러야 할 능력, 지녀야 할 시각과 통찰력은 어디에 있을까? 나의 경쟁력은 어떤 능력에서 비롯될까?
+
+AI가 어디까지 잘하고 어디서부터 허점이 드러나는지, 내가 무엇을 알고 무엇을 간과했는지, 무엇을 맡기고 무엇을 직접 정해야 하는지를 아는 능력에서 나온다고 생각한다.
+
+이 세 가지에는 공통점이 있다. 어느 것도 특정 분야에 국한되거나 일을 직접 잘 해내는 능력이 아니다. AI라는 도구를, 나 자신을, 그리고 문제를 관리하는 방식을 한 걸음 멀리서 바라보는 능력이다.
+
+ 
+
+이 능력을 하나로 아울러, 메타적인 능력이라 한다.
 
  
 
 ![image.png](/published-assets/902e4455d183e5e4efd16df1d92356a1cd1fc9005f4d2ec134704a10e93dcae3.png)
 
-메타의 뜻은 이렇다고 한다.
+ 
 
-하지만 다이나믹한 변화의 시대에서 내가 갖춰야 할 메타적인 능력은 더 general하게 바라보고 싶다. 특정 분야에 한정되지 않고, 다양한 분야에 통용될 수 있는 능력을 갖추려는 것이다.
+문제를 분해하고 계획을 세우는 범용적인 능력이야말로 AI가 가장 잘하는 것이 아닌가? 라는 의문도 생긴다.
+
+어느 정도는 맞는 말이다. 하지만 우리 인간에게 필요한 능력은 AI와 인간의 역할의 경계를 찾아내는 능력이다. 그 경계는 AI의 발전에 따라 변한다. 오늘 정리한 AI의 약점 목록은 내년이면 뒤처진 정보이겠지만, 약점이 지금 어디에 있는지 찾아내는 능력은 메타적인 능력으로, 모델의 능력에 따라 쓸모 없어지지 않는 능력이다.
+
+특정 분야의 지식이 덜 중요해졌다는 뜻은 아니다. AI가 낸 결과가 맞는지 판단하려면 그 분야에 대한 판단 능력이 있어야 한다. 메타는 지식을 대신하는 것이 아니라 지식을 일반화하여 넓은 곳에 통용될 수 있게 해주는 것이다.
 
  
 
-메타 인지란 본래 자신을 파악하고 객관적으로 분석하여 더 높은 시각에서 볼 수 있는 능력이었다. 내가 갖추고 싶은 메타 인지는 개인에 국한되지 않는다. 사회와 연구 도메인의 동향, 발전 방향을 정확하게 인지하고, 그 안에서 내가 뭘 할 수 있는지를 분석하는 것까지 포함한다. 나는 이것이 완전한 메타 인지에 가깝다고 생각한다.
-
  
 
+일을 한다는 것은 결국 주어진 문제를 푼다는 것인데, 이는 문제를 분석하고, 사람 및 AI 에이전트와 협력하고, 그 모든 과정을 관리하는 일이다.
+
+이 중에서도, 어떤 일을 하든 넓게 통용될 수 있는 메타적인 능력 4가지를 선별해 보았다.
+
+* **문제 중심: System적 사고 -** 문제를 하나의 시스템으로 바라보고, 그 시스템을 general하게 컨트롤할 수 있어야 한다.
+
+* **사람 중심: Communication 능력 -** 많은 사람과의 협업 능력은 개인적인 능력과는 분명히 구별된다. 효과적인 의사소통 방법, 작업의 효과적인 분배 등의 능력이 이에 해당된다.
+
+* **AI 중심: AI Native한 능력 -** 어떤 AI가 어떤 능력에 탁월한지를 알고, 내가 고민해야 할 일의 범위와 AI에게 위임할 일의 범위를 명확하게 인지할 수 있는 능력
+
+* **본인 중심: Self-Awareness -&#x20;**&#xB098; 자신에 대해 알 수 있는 능력이다. 스스로를 있는 그대로 마주하고, 부족한 부분을 발견 및 개선하려는 부단한 노력이 필요하다.
+
  
-
-그렇다면 내가 갖춰야 할 메타적인 능력은 구체적으로 무엇일까?
-
-메타적인 능력은 하나의 개념으로 아우르기에는 너무 방대하지만, 어찌 보면 모든 분야(심지어 일상적인 분야까지)에 통용될 수 있기에 하나씩 개발해 나가는 재미가 있을 것이다.
 
  
 
 ### 1. System적 사고
 
-system적 사고란 문제를 하나의 system으로 볼 수 있는 능력이다. 여기서 모든 process가 결국 하나의 meta system으로 귀결된다는 점이 재미있다.
+system적 사고란 문제를 푸는 것보다 한 단계 위에서, 문제를 푸는 방식을 바라보는 능력이다. 문제 하나를 해결하는 데서 끝내지 않고, 그 문제가 풀리는 과정을 하나의 시스템으로 설계하고 개선하는 것이다.
 
-가령 인공지능 모델을 다룬다면, 어떤 모달리티를 다루던, <주어진 형식의 입력 - 내부 프로세스 - 출력값>의 포맷은 변하지 않는다.
+나는 이것을 다음과 같은 순서로 실천하려고 한다.
 
-복잡한 문제를 풀 때에도 optimal한 경로를 따라간다면 결국 문제를 분해하고, 분석하고, 해결하고, 조합하는 과정은 domain agnostic하다고 볼 수 있겠다.
+* **목표와 범위를 정하기:&#x20;**&#xC815;확한 일의 목표가 무엇인지, 어떤 순서로 어느 범위까지를 일의 범위로 정할 것인지가 분명해야 그 뒤의 과정이 흔들리지 않는다.
 
-이 과정을 이해하고 하나의 시스템으로 이해한 후 모든 문제에 대해 동일한 시스템을 적용할 수 있도록 해야 한다.
+* **경우의 수 따지기:** 일을 시작하기 전에, 선택할 수 있는 길을 decision tree처럼 그려 본다. 머릿속으로만 막연히 떠올릴 때보다, 적어 가면서 빠진 가지가 없는지 검토할 때 놓친 부분을 보완하기 쉽다.
+
+* **Bottleneck 찾기:** 문제 해결 과정에서 반복적으로 리소스를 크게 낭비하거나 퀄리티를 저하시키는 요인이 있다면, 그 병목을 그대로 둔 채 다른 곳을 개선해도 큰 효과를 보기 어렵다.
+
+* **과정을 기록하고, 해결법을 일반화한다.** 문제 해결 과정의 기록이 남아 있어야 같은 문제가 반복되고 있다는 사실이 보인다. 그리고 문제의 해결 방법, 해결 방법까지 도달하는 경로를 일반화하여 어떤 문제를 풀든 가장 빠르게 최적의 경로를 따라 진행할 수 있도록 한다.
+
+이렇게 하면 문제를 하나 풀 때마다 그 결과만 남는 것이 아니라, 다음 문제를 더 쉽게 풀 수 있는 방법이 함께 남게 된다.
+
+다만 일반화에는 주의가 필요하다. 소수의 문제에서 통했던 해결법을 곧바로 스스로의 룰로 정해버리면, 문제에 따른 유연한 대응을 하기 어려워질 수 있다.
 
  
 
@@ -302,43 +366,63 @@ system적 사고란 문제를 하나의 system으로 볼 수 있는 능력이다
 
 ### 2. Communication 능력
 
-agent 시대가 되면서 굉장히 많은 인력이 하나의 scalable한 task에 투입되는 경우가 일상이 되었다.
+agent를 활용하면서 한 사람이 하루에 할 수 있는 일의 양이 크게 늘어났고, 그에 따라 각자의 context도 매일 방대하게 쌓인다.
 
-이 과정에서 agent를 활용하여 한 사람이 하루에 할 수 있는 일의 양이 폭발적으로 늘어나고, 그에 따라 각자의 context도 매일 방대하게 쌓인다.
+그 결과 같은 작업을 진행하는 사람들 사이에서도, 서로의 인지 상태가 misalign되기 쉽고, 일의 priority에 간극이 생기는 주기가 매우 짧아진다. 공통된 목표에서 틀어지지 않으려면 수시로 align하는 과정이 필요하다.
 
-이 때문에 같은 task를 진행하는 사람들끼리 consensus를 맞추고, 공통된 목표에서 틀어지지 않도록 수시로 align하는 과정이 필요하다.
+어려운 점은 소통에도 비용이 든다는 것이다. 가령, 20명이 불필요한 설명에 각자 10분씩만 써도 회의는 굉장히 길어진다.
 
-이를 위해서는 최적화된 communication 능력이 필요하다. 가령 20명이 불필요한 정보를 설명하는 데 각자 10분씩 쓴다고 가정해도 회의는 굉장히 길어진다.
+ 
 
-즉, 다른 사람들에게 나의 프로세스를 전달할 때에는 짧게, 결론부터 말할 수 있어야 한다.
+나는 아래와 같은 공식이 성립한다고 가르침 받았다.
+
+> 개인이 팀에서 drift하는 정도 ≈ task complexity × 혼자 진행한 시간 ÷ team과 방향을 맞춘 횟수
+
+그래서 필요한 것은 소통의 횟수를 무작정 늘리는 것이 아니라, 한 번의 소통에 드는 비용을 낮추는 것이다.
+
+그 비용을 낮추는 기준은 하나라고 생각한다. 소통의 중심은 말하는 내가 아니라 듣는 상대라는 것이다. 내가 말하기 편한 방식보다, 상대가 알아듣기 쉬운 방식을 채택해야 서로에게 필요한 정보만을 주고받을 수 있다.
+
+ 
 
 효율적인 communication 방법
 
-* 두괄식 화법
+* **두괄식 화법:** 두서 없이 말하지 않고, 말하고자 하는 중심 내용을 간결하게 언급한 후, 그것에 대한 부가적인 디테일을 선택적으로 설명한다.
 
-* Coarse-to-fine 화법
+* **Coarse-to-fine으로 말한다.**
 
-  * 누군가에게 내가 어떤 것을 설명하고 싶다면, **큰 그림**을 먼저 그려야 한다.
+  * 내가 말하고자 하는 주제**의 큰 그림**을 먼저 그린다.
 
-  * 상대의 이해도를 체크하면서, 내가 꼭 설명해야 하는 것이 무엇인지 파악한 후, 설명에 대한 전체적인 그림을 그려야 한다.
+  * 상대의 이해도를 확인하면서, 꼭 설명해야 하는 부분만 추가적으로 설명을 덧붙인다.
 
-> 개인이 팀에서 drift하는 정도 ≈ task complexity × task를 푸는 데 걸리는 시간 ÷ team과의 discussion 횟수
+* **상대에게 내 설명에 대한 context가 없다고 전제한다:** 나만 아는 용어나, 맥락을 알아야만 이해되는 표현을 설명 없이 쓰면 상대는 그것에 대한 이해에 큰 에너지를 소모해야 할 뿐만 아니라, 이해에 어긋남이 있을 수 있다.
 
- 
+* **질문할 때는 경우를 나눈다:** 궁금증의 답변에 대해 가능한 경우를 나누고 각각에 대한 내 생각을 붙여서 묻는다. 그러면 상대는 처음부터 설명할 필요 없이, 내가 틀린 지점만 짚어 주면 된다.
 
-### 3. Agent Native한 능력
-
-우리는 어떤 일을 하든 일의 순서와 범위를 확실하게 정해야 한다. 순서와 범위가 최적화되어 있지 않으면 큰 비용 손실로 이어지기 때문이다.
-
-이를 위해서는 에이전트가 할 일과 우리가 할 일을 명확하게 나눌 수 있어야 한다. 이를 agent native라고 하는데, agent가 할 일의 순서와 범위를 정하고, 그 안에서 내가 반드시 해야 할 일들만 구분해 수행할 수 있어야 한다.
-
-결국, AI가 일을 훨씬 효율적으로 할 수 있을 텐데, 작업 프로세스 속에서 최소한의 bottleneck이 되어 일을 관리할 수 있는 능력이라고도 볼 수 있을 것 같다.
+좋은 의사소통은 상대가 사람이든 agent이든 다르지 않다.
 
  
 
-에이전트가 생산성을 극대화할 수 있는 지금, 우리는 ideation에 최대한의 시간을 쏟아야 한다. 목표를 정하고, 목표까지의 trajactory를 세세하게 구성한 후, 내가 원하는 방향으로 작업이 진행될 수 있도록 잘 파일럿해야 한다는 것이다. 이후, 구현(implement of ideation)을 에이전트에게 시키는 것이다.
+ 
 
-여기서 중요한 것은, 내가 implement라고 생각했던 일의 범위가 사실은 ideation일 수 있다는 것이다. 이 과정을 혼동한다면, 결국 내 작업을 완전히 컨트롤할 수 없게 되는 상황에 이르러, 결국에는 큰 비용 손실이 발생할 수 있다.
+### 3. AI Native한 능력
+
+AI Native한 능력이란 지금의 AI가 어느 정도의 일을 해낼 수 있는지 정확히 진단하고, 그에 맞게 AI를 쓰는 능력이다.
+
+이 능력은 AI를 많이 쓴다고 저절로 생기지 않는다. 결과물만 받아서 쓰면, AI가 어디에서 잘했고 어디에 허점이 있는지 남지 않는다. AI를 쓰고 있다는 것과 AI를 제대로 파악하고 있다는 것을 구분해야 한다.
+
+예를 들어, AI는 복잡하게 꼬인 작업 과정을 정리하고 일반화하는 일을 잘한다. 이 강점을 쓰려면 작업의 경로가 남아 있어야 하기 때문에, 문제 해결 과정을 기록하고 그 기록을 에이전트만 아는 것이 아니라 스스로도 숙지하려고 한다. 반면 맥락을 모르는 사람이 읽을 글을 쓰는 일에는 아직 약하다. 자기만 아는 용어를 설명 없이 쓰거나, 말을 지나치게 압축한다.
+
+이러한 판단들은 한 번 내리고 끝나는 것이 아니다. AI가 발전하면서 강점과 약점도 바뀌기 때문에, 그때마다 다시 확인해야 한다.
+
+ 
+
+AI의 체급을 알아야, 무엇을 맡기고 무엇을 내가 직접 정할지를 나눌 수 있다.
+
+에이전트가 구현을 맡아 줄수록, 나는 ideation에 더 많은 시간을 쓸 수 있다. 목표를 정하고, 목표까지의 경로를 구성하고, 작업이 내가 원하는 방향으로 진행되도록 파일럿하는 것이다.
+
+여기서 중요한 것은, 내가 AI의 영역이라고 생각했던 일이 사실은 ideation일 수 있다는 점이다. 나는 한동안 방향을 정하는 것까지가 아이디어의 영역이라고 생각했다. 하지만 정말 중요한 것은 정해진 방향을 어떤 순서와 범위로 진행할지 세밀하게 구체화하는 일, 그리고 문제 해결에서 드러나는 예외 상황을 에이전트와 상의하며 빈틈을 메우는 일까지가 ideation이었다. 이 부분을 간과하면, 그 중요한 결정을 내가 아니라 에이전트의 어림짐작에 맡기게 된다.
+
+그렇다고 과도하게 집착하게 되면, 내가 작업의 bottleneck이 될 수 있다는 점을 잊지 않는다.
 
  
 
@@ -346,57 +430,51 @@ agent 시대가 되면서 굉장히 많은 인력이 하나의 scalable한 task�
 
 ### 4. Self-Awareness
 
-나 자신에 대해 알아야 한다.
-
-사실, 제일 어려운 부분이다. 내가 모른다는 사실을 알아야 하기 때문이다. 내가 정확하게 알고 있는가? 사실, 나도 모르면서 안다고 생각하고 있을 가능성이 있다.
+나 자신에 대해 알아야 한다. 제일 어려운 부분이고, 앞의 능력이 모두 이 능력에 의존한다.
 
 우리는 지식에 대해 세 가지 status를 가질 수 있다.
 
 > Unknowing - Knowing - Doing
 
-여기서 각 status 사이에는 gap이 있다.
+각 status 사이에는 gap이 있다.
 
  
 
-1. Knowing - Doing gap
+**1. Knowing - Doing gap**
 
-우리가 어떤 지식을 알고 있다고 가정하자. 그것을 실행에 옮기는 것은 별개의 문제이다.
+어떤 지식을 알고 있는 것과 그것을 실행에 옮기는 것은 별개의 문제이다.
 
-나는 어떻게 소통하면 효율적이고, 어떤 발표가 깔끔한 발표인지 알고 있다. 하지만, 실시간으로 소통할 때에 최적의 소통 방식을 선택하고, 깔끔한 발표를 구성한다는 것은 굉장히 어려운 일이다.
+나는 어떻게 소통하면 효율적이고, 어떤 발표가 깔끔한 발표인지 알고 있다. 하지만 실시간으로 소통하면서 최적의 방식을 선택하고, 깔끔한 발표를 구성하는 것은 굉장히 어려운 일이다.
 
-내가 어떤 지식을 알고 있는 것과, 실제로 체화시킬 수 있는 것은 엄연히 다른 차원의 state이다.
+AI와 일하는 방식도 마찬가지였다. 맞게 이해했다고 생각하면 헛다리를 짚었고, 좀 알 것 같으면 내가 생각한 것보다 훨씬 정밀하게 생각해야 했다.
+
+지식을 아는 것과 그것을 체화하는 것은 엄연히 다른 차원의 state이다.
+
+이 gap을 줄이기 위해 내가 하려는 것은 두 가지다. 다른 사람에게 수시로 피드백을 받는 것, 그리고 일을 시작하기 전에 배운 방식을 의식적으로 떠올리는 것이다. 알고 있다는 사실이 실천을 보장해 주지 않기 때문에, 잊지 않고 되새김질하는 노력이 필요하다.
+
+ 
+
+**2. Unknowing - Knowing gap**
+
+내가 모른다는 사실을 알고 있다면, 모른다고 말하고 물어볼 수 있다. 정말 어려운 경우는 잘못 알고 있으면서도 안다고 확신하는 때이다. 경험이 쌓이고, 요령이 생긴다고 이 문제에서 자유로워질 수 없다.
+
+그래서 항상 스스로의 확신을 의심할 필요가 있다.
+
+ 
+
+이 gap은 혼자 일할 때 더 위험하다. 틀린 확신을 고쳐 줄 사람이 없기 때문이다. 협업은 그것이 드러나는 자리이고, 늦게 드러날수록 개선에 쓰이는 비용이 커진다.
+
+* 서로 같은 것을 이해하고 있다고 믿은 채 진행한 작업을 되돌려야 한다.
+
+* 틀린 확신 위에 쌓은 판단을 처음부터 다시 따져야 한다.
+
+그렇다고 지레 겁먹을 필요는 없다. 확실히 아는 것, 추측하는 것, 확인이 필요한 것을 구분하면 된다.
 
  
 
  
 
-2. Unknowing - Knowing gap
-
-제일 어려운 문제이다.
-
-내가 모른다는 사실을 알고 있다면, 모른다고 말할 수 있다. 더 어려운 경우는 잘못 알고 있으면서도 안다고 확신하는 때이다.
-
- 
-
-그래서 우리는 끊임없이 의심해야 한다. 스스로를 의심하며 사고할 때에는 optimistic하기보다 pessimistic한 태도를 가져야 한다.
-
-우리가 대단하다고 생각하거나 높은 자리에 있는 사람들조차 스스로에게 optimistic하다. 아니, 오히려 그런 사람들이 자신에 대한 과신에 차 있을 가능성이 높다.
-
-이러한 문제는 혼자 있을 때에는 큰 문제가 되지 않을 수 있다. 하지만 타인과 협업하는 과정에서 이 gap이 드러나면 큰 문제가 발생할 수 있다.
-
-* Align에 큰 비용이 든다.
-
-  * 서로의 consensus를 맞추는 데 불필요한 시간이 소요된다.
-
-* 상사와 대화할 때 나의 무지가 최악의 방식으로 드러날 수 있다.
-
-  * 내가 어떤 지식을 알고 있다고 확신했는데 잘못 알고 있었다면, 나에 대한 상대의 인식이 크게 나빠질 수 있다.
-
-  * 그렇다고 지레 겁먹을 필요는 없다. 내가 가진 지식에 대해 확언하지 않고 suboptimal하게 대답한다면, 오히려 필요한 조언을 받을 기회가 될 것이다.
-
-  * 여기서 suboptimal이란 대답을 회피한다는 뜻이 아니다. Decision tree를 그려 경우를 나눈 뒤, 내가 알고 있는 범위 안에서 최대한 general하게 대답한다는 뜻이다.
-
- 
+마지막으로, 내가 아는 나와 다른 사람에게 보이는 나 사이에도 차이가 있다. 사람들은 내 머릿속이 아니라, 내가 말하고 행동하는 것을 보고 나를 판단한다. 그래서 내가 어떻게 보이고 있는지를 객관적으로 인지하고, 고칠 것은 고쳐 나가야 한다. 이는 남의 시선을 의식하며 살자는 뜻은 아니다.
 
  
 
@@ -404,12 +482,34 @@ agent 시대가 되면서 굉장히 많은 인력이 하나의 scalable한 task�
 
  
 
-메타적인 능력을 깎아 나가는 것은 끝나지 않는 나의 과업일 것이다.
+처음의 질문으로 돌아가 보자. 나는 무엇으로 나 스스로의 경쟁력을 입증할 수 있을까?
 
-이 능력들은 지식과 경험으로 이루어지는 것이 아니라, **태도와 반복**을 통해 자신을 서서히 물들여 가는 과정에서 비롯된다.
+메타적인 능력은 정량/정성적으로 증명되지 않는다. 실시간으로 드러나는 개인의 퍼포먼스에서 증명된다. 이는 일의 진행이 의도한 대로 되고 있는지, 그럴듯하게 틀린 곳을 잡아냈는지, 함께 일한 사람들이 같은 방향을 향하고 있는지에서 드러난다.
 
  
-6:["$","div",null,{"className":"shell","style":{"--bg":"#f3f3f0","--fg":"#111111","--sidebar-width":"248px","--content-width":"992px"},"children":[["$","a",null,{"className":"skip","href":"#main-content","children":"Skip to main content"}],["$","$L11",null,{"children":[["$","div",null,{"className":"brand","children":[["$","$L5",null,{"href":"/","children":["$","strong",null,{"children":["$","$L12",null,{"field":"site/name","value":"Jaeheon Song","label":"이름","linkLab":false}]}]}],["$","$L12",null,{"field":"site/affiliation","value":"SNUVL","label":"소속"}]]}],["$","nav",null,{"className":"nav","aria-label":"Main navigation","children":["$","ul",null,{"children":[["$","li","home",{"children":["$","$L5",null,{"href":"/","aria-current":"page","children":"Home"}]}],["$","li","cv",{"children":["$","$L5",null,{"href":"/cv","aria-current":"$undefined","children":"CV"}]}],["$","li","blog",{"children":["$","$L5",null,{"href":"/blog","aria-current":"$undefined","children":"Notes"}]}]]}]}],["$","ul",null,{"className":"contacts","aria-label":"Contact links","children":[["$","li","LinkedIn",{"children":["$","a",null,{"href":"https://www.linkedin.com/in/thdwogjs/","className":"$undefined","children":["LinkedIn",["$","svg",null,{"className":"external-link-icon","viewBox":"0 0 16 16","width":"12","height":"12","fill":"none","stroke":"currentColor","strokeWidth":"1.4","aria-hidden":"true","children":["$","path",null,{"d":"M6 3H3v10h10v-3M8 2h6v6M14 2 7 9"}]}]]}]}],["$","li","Email",{"children":["$","a",null,{"href":"mailto:dreameerbb@gmail.com","className":"$undefined","children":["dreameerbb@gmail.com",false]}]}]]}]]}],["$","div",null,{"className":"col","children":[["$","$L13",null,{"interactive":true}],["$","main",null,{"id":"main-content","className":"main","tabIndex":-1,"children":[["$","$L14",null,{"site":{"affiliation":"SNUVL","email":"dreameerbb@gmail.com","github_url":"","introduction":"I am a research intern in Professor Gunhee Kim’s Vision & Learning Lab (SNUVL) at Seoul National University, where I am mentored by Wonkwang Lee. My research focuses on vision-language models and world models. I am particularly interested in how these models learn to understand visual environments and predict how they evolve.\n\nAlongside my research, I share research notes and occasional reflections on life beyond the lab.","layout":{"background":"#f3f3f0","blocks":[{"align":"left","body_size":17,"column":1,"hidden":false,"id":"intro","kind":"intro","label":"Introduction","min_height":0,"padding":0,"span":12,"text":"","title_size":52},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"interests","kind":"interests","label":"Research\ninterests","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"records","kind":"records","label":"Education & Awards","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"writing","kind":"writing","label":"Writing","min_height":0,"padding":0,"span":12,"text":"","title_size":13}],"content_width":992,"foreground":"#111111","gap":36,"overrides":{"record/ef365d33-5fd0-4b90-b5c1-fa4463c2f598/description":"GPA: 4.11 / 4.5 · Early graduation"},"sidebar_width":248,"version":1},"name":"Jaeheon Song","research_interests":["Vision-Language Models","World Models"],"role":"SNUVL Intern","scholar_url":"","linkedin_url":"https://www.linkedin.com/in/thdwogjs/"},"featured":[{"id":"educations","title":"Education","entries":[{"id":"ce988a94-b145-431e-a1a3-d20e05725d40","title":"King's College London","subtitle":"Exchange Student, Artificial Intelligence (Completed)","period":"2026-02 – 2026-02","description":"","details":[],"url":"$undefined"},{"id":"ef365d33-5fd0-4b90-b5c1-fa4463c2f598","title":"Korea University","subtitle":"Bachelor in Computer Science and Engineering & Mathematics (Double Major)","period":"2023-03 – 2026-08","description":"GPA: 4.11 / 4.5","details":[],"url":"$undefined"}]},{"id":"awards","title":"Honors & Awards","entries":[{"id":"2a4f5f84-975a-46b1-940a-345891e1b481","title":"KOSCOM AI agent challenge","subtitle":"KOSCOM · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"0b7fb36d-058c-4218-9a25-6c154e7fac22","title":"Fall 2025 College of Informatics Capstone Design Competition","subtitle":"Korea University · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"8bb2a908-4067-4e49-b952-7247d0d8e5af","title":"UNI-CON, Software-Centered University Program","subtitle":"Korea University · Silver Prize","period":"2025-09","description":"","details":[],"url":"$undefined"},{"id":"17cafc0a-91ed-451a-960f-4e7486700843","title":"RE:ALTHON","subtitle":"Google Developer Groups · Grand Prize","period":"2024-12","description":"","details":[],"url":"$undefined"},{"id":"f1353888-8e65-4059-8897-c956024bc394","title":"2024 KU College of Informatics Datathon InThon","subtitle":"Korea University · Gold Prize","period":"2024-11","description":"","details":[],"url":"$undefined"}]}],"posts":[{"category":"생각과 기록","content":"$15","created_at":"2026-11-09T17:32:19.136158+00:00","excerpt":"","id":"e1f3896e-936f-4c21-aeef-a8a50c09597c","published_at":"2026-11-10T17:14:55.504567+00:00","slug":"note-mw9jgrh4","status":"published","tags":[],"title":"감사 (感謝)","updated_at":"2026-11-23T17:14:50.183648+00:00","visibility":"public"},{"category":"생각과 기록","content":"$16","created_at":"2026-11-05T16:12:40.713145+00:00","excerpt":"","id":"e3da7560-53e0-4e43-9c27-ba711af9fccb","published_at":"2026-11-06T08:32:00.042648+00:00","slug":"note-mw3quvij","status":"published","tags":[],"title":"철학과 종교","updated_at":"2026-11-23T17:14:50.238928+00:00","visibility":"public"},{"category":"생각과 기록","content":"$17","created_at":"2026-11-01T10:20:58.318631+00:00","excerpt":"domain agnostic ability","id":"e92c0005-fca2-4d63-beb7-b9b7b2ad9a88","published_at":"2026-11-01T11:11:32.647732+00:00","slug":"note-mw3ea8hj","status":"published","tags":[],"title":"메타 (Meta)","updated_at":"2026-12-12T20:20:43.184229+00:00","visibility":"public"}]}],false]}],"$L18"]}]]}]
+
+메타적인 능력을 깎아 나가는 것은 끝나지 않는 나의 과업일 것이다.
+
+이 능력들은 지식과 경험을 쌓는 것만으로 저절로 생기지 않는다. **태도와 반복**을 통해 자신을 서서히 물들여 가는 과정에서 비롯된다.
+
+ 
+
+ 
+
+### References
+
+[1] Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at Work. *The Quarterly Journal of Economics*, 140(2), 889–942.
+
+[2] Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. *Science*, 381(6654), 187–192.
+
+[3] Brynjolfsson, E., Chandar, B., & Chen, R. (2025). Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence. Stanford Digital Economy Lab.
+
+[4] Dell'Acqua, F., McFowland III, E., Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. *Organization Science*, 37(2), 403–423.
+
+[5] Becker, J., Rush, N., Barnes, E., & Rein, D. (2025). Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. arXiv:2507.09089.
+
+ 
+6:["$","div",null,{"className":"shell","style":{"--bg":"#f3f3f0","--fg":"#111111","--sidebar-width":"248px","--content-width":"992px"},"children":[["$","a",null,{"className":"skip","href":"#main-content","children":"Skip to main content"}],["$","$L11",null,{"children":[["$","div",null,{"className":"brand","children":[["$","$L5",null,{"href":"/","children":["$","strong",null,{"children":["$","$L12",null,{"field":"site/name","value":"Jaeheon Song","label":"이름","linkLab":false}]}]}],["$","$L12",null,{"field":"site/affiliation","value":"SNUVL","label":"소속"}]]}],["$","nav",null,{"className":"nav","aria-label":"Main navigation","children":["$","ul",null,{"children":[["$","li","home",{"children":["$","$L5",null,{"href":"/","aria-current":"page","children":"Home"}]}],["$","li","cv",{"children":["$","$L5",null,{"href":"/cv","aria-current":"$undefined","children":"CV"}]}],["$","li","blog",{"children":["$","$L5",null,{"href":"/blog","aria-current":"$undefined","children":"Notes"}]}]]}]}],["$","ul",null,{"className":"contacts","aria-label":"Contact links","children":[["$","li","LinkedIn",{"children":["$","a",null,{"href":"https://www.linkedin.com/in/thdwogjs/","className":"$undefined","children":["LinkedIn",["$","svg",null,{"className":"external-link-icon","viewBox":"0 0 16 16","width":"12","height":"12","fill":"none","stroke":"currentColor","strokeWidth":"1.4","aria-hidden":"true","children":["$","path",null,{"d":"M6 3H3v10h10v-3M8 2h6v6M14 2 7 9"}]}]]}]}],["$","li","Email",{"children":["$","a",null,{"href":"mailto:dreameerbb@gmail.com","className":"$undefined","children":["dreameerbb@gmail.com",false]}]}]]}]]}],["$","div",null,{"className":"col","children":[["$","$L13",null,{"interactive":true}],["$","main",null,{"id":"main-content","className":"main","tabIndex":-1,"children":[["$","$L14",null,{"site":{"affiliation":"SNUVL","email":"dreameerbb@gmail.com","github_url":"","introduction":"I am a research intern in Professor Gunhee Kim’s Vision & Learning Lab (SNUVL) at Seoul National University, where I am mentored by Wonkwang Lee. My research focuses on vision-language models and world models. I am particularly interested in how these models learn to understand visual environments and predict how they evolve.\n\nAlongside my research, I share research notes and occasional reflections on life beyond the lab.","layout":{"background":"#f3f3f0","blocks":[{"align":"left","body_size":17,"column":1,"hidden":false,"id":"intro","kind":"intro","label":"Introduction","min_height":0,"padding":0,"span":12,"text":"","title_size":52},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"interests","kind":"interests","label":"Research\ninterests","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"records","kind":"records","label":"Education & Awards","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"writing","kind":"writing","label":"Writing","min_height":0,"padding":0,"span":12,"text":"","title_size":13}],"content_width":992,"foreground":"#111111","gap":36,"overrides":{"record/ef365d33-5fd0-4b90-b5c1-fa4463c2f598/description":"GPA: 4.11 / 4.5 · Early graduation"},"sidebar_width":248,"version":1},"name":"Jaeheon Song","research_interests":["Vision-Language Models","World Models"],"role":"SNUVL Intern","scholar_url":"","linkedin_url":"https://www.linkedin.com/in/thdwogjs/"},"featured":[{"id":"educations","title":"Education","entries":[{"id":"ce988a94-b145-431e-a1a3-d20e05725d40","title":"King's College London","subtitle":"Exchange Student, Artificial Intelligence (Completed)","period":"2026-02 – 2026-02","description":"","details":[],"url":"$undefined"},{"id":"ef365d33-5fd0-4b90-b5c1-fa4463c2f598","title":"Korea University","subtitle":"Bachelor in Computer Science and Engineering & Mathematics (Double Major)","period":"2023-03 – 2026-08","description":"GPA: 4.11 / 4.5","details":[],"url":"$undefined"}]},{"id":"awards","title":"Honors & Awards","entries":[{"id":"2a4f5f84-975a-46b1-940a-345891e1b481","title":"KOSCOM AI agent challenge","subtitle":"KOSCOM · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"0b7fb36d-058c-4218-9a25-6c154e7fac22","title":"Fall 2025 College of Informatics Capstone Design Competition","subtitle":"Korea University · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"8bb2a908-4067-4e49-b952-7247d0d8e5af","title":"UNI-CON, Software-Centered University Program","subtitle":"Korea University · Silver Prize","period":"2025-09","description":"","details":[],"url":"$undefined"},{"id":"17cafc0a-91ed-451a-960f-4e7486700843","title":"RE:ALTHON","subtitle":"Google Developer Groups · Grand Prize","period":"2024-12","description":"","details":[],"url":"$undefined"},{"id":"f1353888-8e65-4059-8897-c956024bc394","title":"2024 KU College of Informatics Datathon InThon","subtitle":"Korea University · Gold Prize","period":"2024-11","description":"","details":[],"url":"$undefined"}]}],"posts":[{"category":"생각과 기록","content":"$15","created_at":"2026-11-09T17:32:19.136158+00:00","excerpt":"","id":"e1f3896e-936f-4c21-aeef-a8a50c09597c","published_at":"2026-11-10T17:14:55.504567+00:00","slug":"note-mw9jgrh4","status":"published","tags":[],"title":"감사 (感謝)","updated_at":"2026-11-23T17:14:50.183648+00:00","visibility":"public"},{"category":"생각과 기록","content":"$16","created_at":"2026-11-05T16:12:40.713145+00:00","excerpt":"","id":"e3da7560-53e0-4e43-9c27-ba711af9fccb","published_at":"2026-11-06T08:32:00.042648+00:00","slug":"note-mw3quvij","status":"published","tags":[],"title":"철학과 종교","updated_at":"2026-11-23T17:14:50.238928+00:00","visibility":"public"},{"category":"생각과 기록","content":"$17","created_at":"2026-11-01T10:20:58.318631+00:00","excerpt":"domain agnostic ability","id":"e92c0005-fca2-4d63-beb7-b9b7b2ad9a88","published_at":"2026-11-01T11:11:32.647732+00:00","slug":"note-mw3ea8hj","status":"published","tags":[],"title":"메타 (Meta)","updated_at":"2026-12-13T10:39:01.235209+00:00","visibility":"public"}]}],false]}],"$L18"]}]]}]
 18:["$","footer",null,{"className":"foot","children":["© ","Jaeheon Song"]}]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
