@@ -11,78 +11,80 @@ e:"$Sreact.suspense"
 10:I[4431,[],""]
 :HL["/_next/static/css/05eaf7c0f0bf9f6a.css","style"]
 :HL["/_next/static/css/951d6efd515554f7.css","style"]
-0:{"P":null,"b":"076c537ae997b39edbd90ad64ef303bc7c9448303e343ad52f7249dd92c152fc","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/05eaf7c0f0bf9f6a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/951d6efd515554f7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap main","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"empty","children":"This page is unavailable or has moved."}],["$","$L5",null,{"href":"/","children":"Back to home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+0:{"P":null,"b":"3de5b0a6d68148f2fa0485822016a0cb24c56a5901e660ab34403a5351f41d43","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/05eaf7c0f0bf9f6a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/951d6efd515554f7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap main","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"empty","children":"This page is unavailable or has moved."}],["$","$L5",null,{"href":"/","children":"Back to home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
 11:I[190,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"EditableSidebar"]
 12:I[190,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"EditableText"]
 13:I[5444,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"ResearchBackground"]
 14:I[3467,["664","static/chunks/664-6d821dc1aacb6b48.js","536","static/chunks/536-0e94a08abcd8ee40.js","906","static/chunks/906-b367b51e39088cdf.js","974","static/chunks/app/page-c68f7058d8da209c.js"],"HomeCanvas"]
-15:Tba5, 
+15:T13ab,만사에 감사하는 태도를 가지려 했고, 지금도 노력하는 중이다.
 
-만사에 감사하는 태도를 가지려 했고, 지금도 노력하는 중이다.
-
-어떤 것들에 대한 감사인가?
+나에게 감사란, 일상에서의 작은 소중함부터 지금의 자취를 만들 수 있도록 도운 모든 것에 대한 감사이자, 앞으로 더 나아가기 위한 태도이다.
 
  
 
-주로, 나를 둘러싼 환경과 나 자신에 대한 감사가 될 것 같다.
+### 당연하게 여기지 않는 것
 
- 
+쥐고 있는 것은 익숙해지는 순간 눈에 보이지 않게 된다. 건강도, 곁에 있는 사람도, 배울 수 있는 환경도 그렇다.
 
-### 스스로에 대한 감사
-
-* 다치거나 아픈 곳 없이 하고 싶은 것을 하고, 먹고 싶은 것을 먹고, 가고 싶은 곳에 갈 수 있음에 감사한다.
-
-* 평소 자기 계발을 게을리하지 않아, 목표가 생겼을 때 바로 추진할 수 있는 체력과 능력을 갖추고 있음에 감사한다.
-
-* 험난한 과정을 딛고 올곧게 성장해, 스스로를 믿을 수 있는 사람이 되었음에 감사한다.
-
- 
-
-나 자신에 대한 감사는 어찌 보면 자만하지 않도록 하는 하나의 장치가 될 수 있을 것 같다.
-
-또한, 지금 내가 쥐고 있는 것을 당연하게 여기지 않고 감사할 수 있다면, 내가 쥐고 있는 것의 가치를 다시 생각하게 된다. 그리고 그것을 지키기 위해 노력하는 선순환으로 이어질 것이다.
+지금 내가 쥐고 있는 것을 당연하게 여기지 않으면, 그것의 가치를 다시 생각하게 된다. 가치를 아는 것은 지키려고 노력하게 하는 결과로 이어진다. 나에게 감사는 기분이나 선민의식이 아니고, 가치를 재고하고 지키기 위한 습관에 가깝다.
 
  
 
  
 
-나를 둘러 싼 환경에 대한 감사
+### 나를 둘러싼 환경에 대한 감사
 
-* 나를 부족함 없이 키워 주셨고, 항상 건강하신 부모님께 감사한다.
+지금의 나는 혼자 만들어진 것이 아니다.
 
-* 좋은 멘토를 만날 수 있었음에 감사한다.
+부모님은 나를 부족함 없이 키워 주셨고, 지금도 건강하시다. 가장 오래 곁에 있었기에 가장 당연하게 여기기 쉬운 것이지만, 내가 하고 싶은 일에 마음 놓고 집중할 수 있게 해주는 감사해야 하는 것이다.
 
-  * 스물세 살인 지금, 값진 가르침을 주고 계신 멘토님께 감사한다.
+좋은 멘토를 만난 것에도 감사한다. 지금 나는 연구뿐만 아니라 일 자체를 어떻게 잘할 수 있는지를 배우고 있다. 멘토님은 내 사고방식에서 같은 부분을 몇 번이고 다시 짚어 주신다. 같은 말을 반복하는 것은 가르치는 쪽에게도 에너지가 드는 일이다. 그럼에도 계속 짚어 주신다는 사실을, 나는 당연하게 여기지 않으려 한다.
 
-  * 연구뿐만 아니라 일 자체를 어떻게 잘할 수 있는지, 사고방식을 계속 교정해 주시고 교정해 주시는 데 감사한다. 같은 부분을 반복해서 짚어 주는 일도 에너지가 드는 일일 텐데 말이다.
-
-  * 그 가르침을 최대한 흡수할 수 있는 환경에 있음에 감사한다.
-
-    * 어떤 능력이 중요한지 아는 멘토, 그 능력을 가르칠 수 있는 멘토, 그리고 배울 준비가 되어 있는 멘티가 모두 갖추어진 환경에 감사하다.
+어떤 능력이 중요한지 알고, 그것을 가르칠 수 있으며, 가르치려는 마음까지 있는 사람을 만나는 것은 내 노력만으로 되는 일이 아니다. 그래서 이 시기를 허투로 보내지 않는 것이, 내가 할 수 있는 최선의 감사라고 생각한다.
 
  
 
  
 
-대상이 어떻게 되던 간에, 감사하는 태도를 가지면 많은 장점이 있는 것 같다.
+### 나 자신에 대한 감사
 
-* 긍정적인 태도를 통해 올곧은 마음가짐을 지향할 수 있다.
+환경만큼이나 당연하게 여기기 쉬운 것이 나 자신이다.
 
-* 감사하는 마음이 상대방에게 전해진다면, 좋은 인상을 줄 수 있다.
+다치거나 아픈 곳 없이 하고 싶은 것을 하고, 가고 싶은 곳에 갈 수 있다. 목표가 생겼을 때 바로 추진할 수 있는 체력과 능력이 있다. 쉽지 않은 과정을 지나오면서도 스스로를 믿을 수 있는 사람이 되었다. 나는 이것들에 감사한다.
 
-* 가르침을 감사하는 태도로 받아들이면, 더 빠르게 흡수하고 체화할 수 있는 것 같다.
+누군가에겐 이것이 자랑처럼 들릴 수 있다. 하지만 '내가 해냈다'고 말하는 것과 '감사하다'고 말하는 것을 분명히 구분하고 싶다. 노력할 수 있는 몸과 환경, 그리고 노력이 결과로 이어진 운까지 내가 어찌할 수 없는 변수들이다. 이것들에 대한 감사는 오히려 스스로를 겸손하게 만들어준다.
+
+그리고 감사는 지금 가진 것을 지키게 한다. 건강과 체력은 가만히 두어도 유지되는 것이 아니고, 스스로에 대한 믿음도 되돌아보지 않으면 과신, 맹신으로 변질하기 쉽다. 스스로에 대한 감사는, 자만하지 않으면서 지금의 나를 지켜 나가게 하는 장치이다.
 
  
 
-다만, 감사하는 마음으로 받아들인다는 것은 모든 가르침을 있는 그대로 따르는 것과는 다르다.
+ 
 
-1. 나는 나에게 도움이 되는 가르침과 그렇지 않은 가르침을 구분하는 편이다.
+### 감사와 판단
 
-2. 나에게 맞지 않는다고 느껴지는 가르침은 그 의도와 본질을 파악한 뒤, 받아들일지 판단한다.
+앞에서 배우는 시기를 허투로 보내지 않는 것이 최선의 감사라고 했다. 다만 그것이 모든 가르침을 맹목적으로 따르는 것과는 구분되어야 한다.
 
-3. 나에게 도움이 될 것 같은 가르침이라면 최대한 열린 마음으로 받아들이고, 빠르게 흡수하려고 한다.
+가르침에 대한 감사는 그 사람이 나를 위해 쓴 시간과 마음을 향한 것이다. 그 내용이 나에게 맞는지는 따로 따져야 한다. 그러지 않는다면, 감정적으로 판단하여 따져 보지 않고 따르거나, 동의하지 않는 말이라서 감사하는 마음을 잃는 오만함에 빠질 수 있다.
 
-4. 그렇다고 내 판단이 항상 옳다는 것은 아니다. 그럼에도 이런 방식을 택하는 것은, 그 과정에서 나의 주관을 견고히 할 수 있을 것 같기 때문이다.
+ 
+
+그래서 나는 이렇게 하려고 한다. 도움이 될 것 같은 가르침은 열린 마음으로 받아들이고, 빠르게 흡수한다. 나에게 맞지 않는다고 느껴지는 가르침은 곧바로 버리지 않고, 그 말이 나온 의도와 본질을 먼저 파악한 뒤에 받아들일지 판단한다.
+
+이 방식을 택하기 위해 선행되어야 하는 중요한 마음가짐이 있다. 스스로에게 솔직하고, 쓴 것을 삼킬 줄 아는 용기가 필요하다. '나에게 맞지 않는다'는 느낌이 실제로는 '듣기 불편하다'일 수 있다. 정작 필요한 가르침이 불편하게 들릴 때가 있다.
+
+그래서 다른 의견에 기반한 가르침도 나에게는 맞지 않는다고 확정짓지 않는다. 이는 스스로에 대한 의심과 더불어, 지속적인 발전에 효과적인 방법이 될 수 있다. 따져 본다는 것은 그 가르침을 끝까지 내 것으로 만들려는 노력이고, 나는 그것이 가르침에 대한 본질적인 감사 방식이라고 생각한다.
+
+ 
+
+ 
+
+***
+
+ 
+
+감사는 나에게 회고하는 것으로 시작해서, 앞으로 나아가는 것으로 이어진다. 받은 것을 당연하게 여기지 않고, 그 가치를 알고, 지키고, 그것을 발판 삼아 더 나아가는 것이다.
+
+만사에 감사한다는 것은 여전히 어렵다. 그래서 꾸준히 노력하는 중이다.
 
  
 16:T2615, 
@@ -509,7 +511,7 @@ AI와 일하는 방식도 마찬가지였다. 맞게 이해했다고 생각하�
 [5] Becker, J., Rush, N., Barnes, E., & Rein, D. (2025). Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. arXiv:2507.09089.
 
  
-6:["$","div",null,{"className":"shell","style":{"--bg":"#f3f3f0","--fg":"#111111","--sidebar-width":"248px","--content-width":"992px"},"children":[["$","a",null,{"className":"skip","href":"#main-content","children":"Skip to main content"}],["$","$L11",null,{"children":[["$","div",null,{"className":"brand","children":[["$","$L5",null,{"href":"/","children":["$","strong",null,{"children":["$","$L12",null,{"field":"site/name","value":"Jaeheon Song","label":"이름","linkLab":false}]}]}],["$","$L12",null,{"field":"site/affiliation","value":"SNUVL","label":"소속"}]]}],["$","nav",null,{"className":"nav","aria-label":"Main navigation","children":["$","ul",null,{"children":[["$","li","home",{"children":["$","$L5",null,{"href":"/","aria-current":"page","children":"Home"}]}],["$","li","cv",{"children":["$","$L5",null,{"href":"/cv","aria-current":"$undefined","children":"CV"}]}],["$","li","blog",{"children":["$","$L5",null,{"href":"/blog","aria-current":"$undefined","children":"Notes"}]}]]}]}],["$","ul",null,{"className":"contacts","aria-label":"Contact links","children":[["$","li","LinkedIn",{"children":["$","a",null,{"href":"https://www.linkedin.com/in/thdwogjs/","className":"$undefined","children":["LinkedIn",["$","svg",null,{"className":"external-link-icon","viewBox":"0 0 16 16","width":"12","height":"12","fill":"none","stroke":"currentColor","strokeWidth":"1.4","aria-hidden":"true","children":["$","path",null,{"d":"M6 3H3v10h10v-3M8 2h6v6M14 2 7 9"}]}]]}]}],["$","li","Email",{"children":["$","a",null,{"href":"mailto:dreameerbb@gmail.com","className":"$undefined","children":["dreameerbb@gmail.com",false]}]}]]}]]}],["$","div",null,{"className":"col","children":[["$","$L13",null,{"interactive":true}],["$","main",null,{"id":"main-content","className":"main","tabIndex":-1,"children":[["$","$L14",null,{"site":{"affiliation":"SNUVL","email":"dreameerbb@gmail.com","github_url":"","introduction":"I am a research intern in Professor Gunhee Kim’s Vision & Learning Lab (SNUVL) at Seoul National University, where I am mentored by Wonkwang Lee. My research focuses on vision-language models and world models. I am particularly interested in how these models learn to understand visual environments and predict how they evolve.\n\nAlongside my research, I share research notes and occasional reflections on life beyond the lab.","layout":{"background":"#f3f3f0","blocks":[{"align":"left","body_size":17,"column":1,"hidden":false,"id":"intro","kind":"intro","label":"Introduction","min_height":0,"padding":0,"span":12,"text":"","title_size":52},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"interests","kind":"interests","label":"Research\ninterests","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"records","kind":"records","label":"Education & Awards","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"writing","kind":"writing","label":"Writing","min_height":0,"padding":0,"span":12,"text":"","title_size":13}],"content_width":992,"foreground":"#111111","gap":36,"overrides":{"record/ef365d33-5fd0-4b90-b5c1-fa4463c2f598/description":"GPA: 4.11 / 4.5 · Early graduation"},"sidebar_width":248,"version":1},"name":"Jaeheon Song","research_interests":["Vision-Language Models","World Models"],"role":"SNUVL Intern","scholar_url":"","linkedin_url":"https://www.linkedin.com/in/thdwogjs/"},"featured":[{"id":"educations","title":"Education","entries":[{"id":"ce988a94-b145-431e-a1a3-d20e05725d40","title":"King's College London","subtitle":"Exchange Student, Artificial Intelligence (Completed)","period":"2026-02 – 2026-02","description":"","details":[],"url":"$undefined"},{"id":"ef365d33-5fd0-4b90-b5c1-fa4463c2f598","title":"Korea University","subtitle":"Bachelor in Computer Science and Engineering & Mathematics (Double Major)","period":"2023-03 – 2026-08","description":"GPA: 4.11 / 4.5","details":[],"url":"$undefined"}]},{"id":"awards","title":"Honors & Awards","entries":[{"id":"2a4f5f84-975a-46b1-940a-345891e1b481","title":"KOSCOM AI agent challenge","subtitle":"KOSCOM · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"0b7fb36d-058c-4218-9a25-6c154e7fac22","title":"Fall 2025 College of Informatics Capstone Design Competition","subtitle":"Korea University · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"8bb2a908-4067-4e49-b952-7247d0d8e5af","title":"UNI-CON, Software-Centered University Program","subtitle":"Korea University · Silver Prize","period":"2025-09","description":"","details":[],"url":"$undefined"},{"id":"17cafc0a-91ed-451a-960f-4e7486700843","title":"RE:ALTHON","subtitle":"Google Developer Groups · Grand Prize","period":"2024-12","description":"","details":[],"url":"$undefined"},{"id":"f1353888-8e65-4059-8897-c956024bc394","title":"2024 KU College of Informatics Datathon InThon","subtitle":"Korea University · Gold Prize","period":"2024-11","description":"","details":[],"url":"$undefined"}]}],"posts":[{"category":"생각과 기록","content":"$15","created_at":"2026-11-09T17:32:19.136158+00:00","excerpt":"","id":"e1f3896e-936f-4c21-aeef-a8a50c09597c","published_at":"2026-11-10T17:14:55.504567+00:00","slug":"note-mw9jgrh4","status":"published","tags":[],"title":"감사 (感謝)","updated_at":"2026-11-23T17:14:50.183648+00:00","visibility":"public"},{"category":"생각과 기록","content":"$16","created_at":"2026-11-05T16:12:40.713145+00:00","excerpt":"","id":"e3da7560-53e0-4e43-9c27-ba711af9fccb","published_at":"2026-11-06T08:32:00.042648+00:00","slug":"note-mw3quvij","status":"published","tags":[],"title":"철학과 종교","updated_at":"2026-11-23T17:14:50.238928+00:00","visibility":"public"},{"category":"생각과 기록","content":"$17","created_at":"2026-11-01T10:20:58.318631+00:00","excerpt":"domain agnostic ability","id":"e92c0005-fca2-4d63-beb7-b9b7b2ad9a88","published_at":"2026-11-01T11:11:32.647732+00:00","slug":"note-mw3ea8hj","status":"published","tags":[],"title":"메타 (Meta)","updated_at":"2026-12-13T10:39:01.235209+00:00","visibility":"public"}]}],false]}],"$L18"]}]]}]
+6:["$","div",null,{"className":"shell","style":{"--bg":"#f3f3f0","--fg":"#111111","--sidebar-width":"248px","--content-width":"992px"},"children":[["$","a",null,{"className":"skip","href":"#main-content","children":"Skip to main content"}],["$","$L11",null,{"children":[["$","div",null,{"className":"brand","children":[["$","$L5",null,{"href":"/","children":["$","strong",null,{"children":["$","$L12",null,{"field":"site/name","value":"Jaeheon Song","label":"이름","linkLab":false}]}]}],["$","$L12",null,{"field":"site/affiliation","value":"SNUVL","label":"소속"}]]}],["$","nav",null,{"className":"nav","aria-label":"Main navigation","children":["$","ul",null,{"children":[["$","li","home",{"children":["$","$L5",null,{"href":"/","aria-current":"page","children":"Home"}]}],["$","li","cv",{"children":["$","$L5",null,{"href":"/cv","aria-current":"$undefined","children":"CV"}]}],["$","li","blog",{"children":["$","$L5",null,{"href":"/blog","aria-current":"$undefined","children":"Notes"}]}]]}]}],["$","ul",null,{"className":"contacts","aria-label":"Contact links","children":[["$","li","LinkedIn",{"children":["$","a",null,{"href":"https://www.linkedin.com/in/thdwogjs/","className":"$undefined","children":["LinkedIn",["$","svg",null,{"className":"external-link-icon","viewBox":"0 0 16 16","width":"12","height":"12","fill":"none","stroke":"currentColor","strokeWidth":"1.4","aria-hidden":"true","children":["$","path",null,{"d":"M6 3H3v10h10v-3M8 2h6v6M14 2 7 9"}]}]]}]}],["$","li","Email",{"children":["$","a",null,{"href":"mailto:dreameerbb@gmail.com","className":"$undefined","children":["dreameerbb@gmail.com",false]}]}]]}]]}],["$","div",null,{"className":"col","children":[["$","$L13",null,{"interactive":true}],["$","main",null,{"id":"main-content","className":"main","tabIndex":-1,"children":[["$","$L14",null,{"site":{"affiliation":"SNUVL","email":"dreameerbb@gmail.com","github_url":"","introduction":"I am a research intern in Professor Gunhee Kim’s Vision & Learning Lab (SNUVL) at Seoul National University, where I am mentored by Wonkwang Lee. My research focuses on vision-language models and world models. I am particularly interested in how these models learn to understand visual environments and predict how they evolve.\n\nAlongside my research, I share research notes and occasional reflections on life beyond the lab.","layout":{"background":"#f3f3f0","blocks":[{"align":"left","body_size":17,"column":1,"hidden":false,"id":"intro","kind":"intro","label":"Introduction","min_height":0,"padding":0,"span":12,"text":"","title_size":52},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"interests","kind":"interests","label":"Research\ninterests","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"records","kind":"records","label":"Education & Awards","min_height":0,"padding":0,"span":12,"text":"","title_size":13},{"align":"left","body_size":15,"column":1,"hidden":false,"id":"writing","kind":"writing","label":"Writing","min_height":0,"padding":0,"span":12,"text":"","title_size":13}],"content_width":992,"foreground":"#111111","gap":36,"overrides":{"record/ef365d33-5fd0-4b90-b5c1-fa4463c2f598/description":"GPA: 4.11 / 4.5 · Early graduation"},"sidebar_width":248,"version":1},"name":"Jaeheon Song","research_interests":["Vision-Language Models","World Models"],"role":"SNUVL Intern","scholar_url":"","linkedin_url":"https://www.linkedin.com/in/thdwogjs/"},"featured":[{"id":"educations","title":"Education","entries":[{"id":"ce988a94-b145-431e-a1a3-d20e05725d40","title":"King's College London","subtitle":"Exchange Student, Artificial Intelligence (Completed)","period":"2026-02 – 2026-02","description":"","details":[],"url":"$undefined"},{"id":"ef365d33-5fd0-4b90-b5c1-fa4463c2f598","title":"Korea University","subtitle":"Bachelor in Computer Science and Engineering & Mathematics (Double Major)","period":"2023-03 – 2026-08","description":"GPA: 4.11 / 4.5","details":[],"url":"$undefined"}]},{"id":"awards","title":"Honors & Awards","entries":[{"id":"2a4f5f84-975a-46b1-940a-345891e1b481","title":"KOSCOM AI agent challenge","subtitle":"KOSCOM · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"0b7fb36d-058c-4218-9a25-6c154e7fac22","title":"Fall 2025 College of Informatics Capstone Design Competition","subtitle":"Korea University · Top Excellence Award","period":"2025-12","description":"","details":[],"url":"$undefined"},{"id":"8bb2a908-4067-4e49-b952-7247d0d8e5af","title":"UNI-CON, Software-Centered University Program","subtitle":"Korea University · Silver Prize","period":"2025-09","description":"","details":[],"url":"$undefined"},{"id":"17cafc0a-91ed-451a-960f-4e7486700843","title":"RE:ALTHON","subtitle":"Google Developer Groups · Grand Prize","period":"2024-12","description":"","details":[],"url":"$undefined"},{"id":"f1353888-8e65-4059-8897-c956024bc394","title":"2024 KU College of Informatics Datathon InThon","subtitle":"Korea University · Gold Prize","period":"2024-11","description":"","details":[],"url":"$undefined"}]}],"posts":[{"category":"생각과 기록","content":"$15","created_at":"2026-11-09T17:32:19.136158+00:00","excerpt":"","id":"e1f3896e-936f-4c21-aeef-a8a50c09597c","published_at":"2026-11-10T17:14:55.504567+00:00","slug":"note-mw9jgrh4","status":"published","tags":[],"title":"감사 (感謝)","updated_at":"2026-12-13T11:22:37.250274+00:00","visibility":"public"},{"category":"생각과 기록","content":"$16","created_at":"2026-11-05T16:12:40.713145+00:00","excerpt":"","id":"e3da7560-53e0-4e43-9c27-ba711af9fccb","published_at":"2026-11-06T08:32:00.042648+00:00","slug":"note-mw3quvij","status":"published","tags":[],"title":"철학과 종교","updated_at":"2026-11-23T17:14:50.238928+00:00","visibility":"public"},{"category":"생각과 기록","content":"$17","created_at":"2026-11-01T10:20:58.318631+00:00","excerpt":"domain agnostic ability","id":"e92c0005-fca2-4d63-beb7-b9b7b2ad9a88","published_at":"2026-11-01T11:11:32.647732+00:00","slug":"note-mw3ea8hj","status":"published","tags":[],"title":"메타 (Meta)","updated_at":"2026-12-13T10:39:01.235209+00:00","visibility":"public"}]}],false]}],"$L18"]}]]}]
 18:["$","footer",null,{"className":"foot","children":["© ","Jaeheon Song"]}]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
